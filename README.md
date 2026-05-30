@@ -1,5 +1,5 @@
-## Hi there 👋
-
+# 한신대학교 자유전공학부 양다연입니다 👋
+## 
 <!--
 **apeach1223-hue/apeach1223-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
